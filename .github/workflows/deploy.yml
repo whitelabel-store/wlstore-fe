@@ -353,7 +353,7 @@ jobs:
       # 6) SBOM: a lista de componentes da imagem (pacotes do SO e libs),
       #    anexada como atestado assinado. Responde "estamos usando a lib X
       #    vulnerável?" sem baixar a imagem.
-      - uses: anchore/sbom-action@v0.24.3
+      - uses: anchore/sbom-action@v0.24.4
         if: env.PUBLISH == 'true'
         with:
           image: ${{ steps.img.outputs.name }}@${{ steps.push.outputs.digest }}
